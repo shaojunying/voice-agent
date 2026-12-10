@@ -591,7 +591,7 @@ the GPT Live protocol.
 
 | Checkbox | Saved behavior |
 | --- | --- |
-| Checked: after | Applies [`enhanced-turn-detection.json`](enhanced-turn-detection.json) and `mai-transcribe-2-streaming`. Includes backchannel filtering, explicit interruption phrases, a three-word speech-start threshold while the assistant speaks, and `microsoft-decision-1` end-of-turn detection with the seven-digit account-number rule. |
+| Checked: after | Applies [`enhanced-turn-detection.json`](enhanced-turn-detection.json) and `mai-transcribe-2-streaming`. Includes backchannel filtering, explicit interruption phrases, a three-word speech-start threshold while the assistant speaks, and `microsoft-decision-1.1` end-of-turn detection with the seven-digit account-number rule. |
 | Unchecked: before, on supported models | Restores the previous turn-detection and transcription settings, then applies the transcription language policy above: auto-detect except for the two Azure Speech models. |
 
 The UI labels pending changes as **Not saved** until publication succeeds.
